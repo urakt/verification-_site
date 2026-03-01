@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Human Verification</title>
+</head>
+<body style="text-align:center; margin-top:100px; font-family:Arial;">
+  <h2>Human Verification</h2>
+  <p>Solve this to continue:</p>
+  <h3>What is 7 + 5?</h3>
+  <input type="text" id="answer" placeholder="Enter answer">
+  <button onclick="check()">Verify</button>
+
+  <p id="result"></p>
+
+  <script>
+    function check() {
+      let ans = document.getElementById("answer").value;
+      if(ans == "12"){
+        document.getElementById("result").innerHTML = "Verified ✅ You are human.";
+      } else {
+        document.getElementById("result").innerHTML = "Wrong answer ❌";
+      }
+    }
+  </script>
+</body>
+</html>
